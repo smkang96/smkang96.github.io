@@ -10,7 +10,7 @@ related_posts: true
 
 How did people learn to read this stuff?
 
-![a close-up image of a cuneiform inscription](/assets/images/2026-07-24-21-45-34.png){: width="600" .center}
+![a close-up image of a cuneiform inscription](/assets/images/2026-07-24-21-45-34.webp){: width="600" .center}
 
 I don't know why, but I've been thinking about this for a few months now, and decided to get to the bottom of it. 
 
@@ -26,7 +26,7 @@ Necessary caveats: I am (obviously) not an expert. While I wrote the post in its
 
 Travelers visiting ancient Persian lands regularly encountered sculptures accompanied by mysterious 'decorations':
 
-![dense cuneiform with sculpted figurines to the left, right, and bottom.](/assets/images/2026-07-24-23-30-31.png){: width="600" .center}
+![dense cuneiform with sculpted figurines to the left, right, and bottom.](/assets/images/2026-07-24-23-30-31.webp){: width="600" .center}
 
 Many thought this was text, and tried to decipher it, without making much (known) progress. Nonetheless, there were some early guesses which turned out to be correct. For example, the Italian traveler Pietro Della Valle, who had been in the region between 1616-1621, saw the glyph
 
@@ -48,7 +48,7 @@ Such was the state by the 1760s - controversy on whether cuneiform even represen
 
 Carsten Niebuhr, a German mathematician and cartographer, excelled in his studies, and was thus recommended to be part of the Danish Arabia expedition at the age of 27. You can see his journey route below:
 
-![map of the danish expedition to yemen](/assets/images/2026-07-25-00-40-35.png){: width="600" .center}
+![map of the danish expedition to yemen](/assets/images/2026-07-25-00-40-35.webp){: width="600" .center}
 
 _Image from [deSyracuse](https://twitter.com/deSyracuse/status/1171377770598977536)._
 
@@ -58,7 +58,7 @@ First, Niebuhr left highly accurate copies of the inscriptions at Persepolis, an
 
 Second, Niebuhr noticed that there was not just one but three types of script. See an image of how he classified them below (on the right, tables B, C, and D):
 
-![Niebuhr's table of script types](/assets/images/2026-07-25-14-25-10.png){: width="600" .center}
+![Niebuhr's table of script types](/assets/images/2026-07-25-14-25-10.webp){: width="600" .center}
 
 Not having seen the inscriptions myself, it is difficult to know how easy it is to tell in person, but once they are organized like this it is relatively easy to see the differences. In type B, for example, the wedges only appear vertically or horizontally, _except_ when the wedge is used alone. In type C, various forms of diagonally oriented wedges appear. Type D is somewhat similar to type B, but there are generally more wedges. Probably there was some physical separation between the blocks, making it easier for Niebuhr to tell that they were meant to be distinct.
 
@@ -104,7 +104,7 @@ Grotefend provides a stronger reason why the script is read left-to-right: namel
 
 Here, Grotefend did not give a specific example, but it's fairly easy to find one. Consider the often-recurring pattern "𐎧𐏁𐎠𐎹𐎰𐎡𐎹", and how it is recorded in Niebuhr's original table. We can see an instance of the _left_ part of it appearing on the right side of second line and the _right_ part at the left side of the third line. This provides reasonably strong indication that the glyphs are read left-to-right, top-to-bottom, just like the Latin alphabet usually is.
 
-![linebreak of common cuneiform word](/assets/images/2026-07-25-16-22-04.png){: width="600" .center}
+![linebreak of common cuneiform word](/assets/images/2026-07-25-16-22-04.webp){: width="600" .center}
 
 ### The pattern "𐎧𐏁𐎠𐎹𐎰𐎡𐎹" likely means "king", with the king's name appearing to its left
 
@@ -190,7 +190,7 @@ The "kh" read is also corroborated by our key word "king", "𐎧𐏁𐎠𐎹𐎰
 
 Grotefend, not being an expert in ancient Persian himself, used a dictionary of Old Persian words to reconstruct even more. For example, <span style="color:purple">𐎺𐏀𐎼𐎣</span> would read as "e?r?" based on what we have deduced. Grotefend thinks this word is an adjective (as it appears after "king"), and finds from the dictionary the word "eghré", meaning "strong" or "great". Thus he further connected "𐏀" with "gh" and "𐎣" with "é". Through such a process, he constructed the following table and provided the meaning of the shorter inscriptions from Niebuhr:
 
-![grotefend's table of old persian cuneiform decipherment](/assets/images/2026-07-26-18-24-36.png){: width="600" .center}
+![grotefend's table of old persian cuneiform decipherment](/assets/images/2026-07-26-18-24-36.webp){: width="600" .center}
 
 Well, then, this looks good, are we done now?
 
@@ -236,7 +236,7 @@ We have told the story of how the cuneiform type in Niebuhr's Table B, which he 
 
 Here, the British officer Henry Rawlinson played a role similar to Niebuhr. During his time in Persia, Rawlinson provided an accurate depiction of the [Behistun Inscription](https://en.wikipedia.org/wiki/Behistun_inscription), which has inscriptions in all cuneiform types, but which are much longer. This seems to have been enough source material for the decipherment of the other types. Just look at how much is inscribed: all the "lines" you see on the left, on the right, and on the bottom of the photograph are all in fact cuneiform from what I can see.
 
-![A photograph of the Behistun inscription](/assets/images/2026-08-08-17-59-53.png){: width="600" .center}
+![A photograph of the Behistun inscription](/assets/images/2026-08-08-17-59-53.webp){: width="600" .center}
 
 But that's a story for another day, and I've satisfied my itch for a while. When (if?) we come back to this topic, we'll describe what ideas were used in deciphering the other, substantially more complex cuneiform types.
 
