@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://smkang96.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://smkang96.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-11-27T07:47:11+00:00</updated><id>https://smkang96.github.io/feed.xml</id><title type="html">blank</title><subtitle>Sungmin&apos;s Blog
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://smkang96.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://smkang96.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-02T03:42:12+00:00</updated><id>https://smkang96.github.io/feed.xml</id><title type="html">blank</title><subtitle>Sungmin&apos;s Blog
 </subtitle><entry><title type="html">How Cuneiform?</title><link href="https://smkang96.github.io/blog/2026/how-cuneiform/" rel="alternate" type="text/html" title="How Cuneiform?" /><published>2026-08-08T10:00:00+00:00</published><updated>2026-08-08T10:00:00+00:00</updated><id>https://smkang96.github.io/blog/2026/how-cuneiform</id><content type="html" xml:base="https://smkang96.github.io/blog/2026/how-cuneiform/"><![CDATA[<p>How did people learn to read this stuff?</p>
 
-<p><img src="/assets/images/2026-07-24-21-45-34.png" alt="a close-up image of a cuneiform inscription" width="600" class="center" /></p>
+<p><img src="/assets/images/2026-07-24-21-45-34.webp" alt="a close-up image of a cuneiform inscription" width="600" class="center" /></p>
 
 <p>I don’t know why, but I’ve been thinking about this for a few months now, and decided to get to the bottom of it.</p>
 
@@ -17,7 +17,7 @@
 
 <p>Travelers visiting ancient Persian lands regularly encountered sculptures accompanied by mysterious ‘decorations’:</p>
 
-<p><img src="/assets/images/2026-07-24-23-30-31.png" alt="dense cuneiform with sculpted figurines to the left, right, and bottom." width="600" class="center" /></p>
+<p><img src="/assets/images/2026-07-24-23-30-31.webp" alt="dense cuneiform with sculpted figurines to the left, right, and bottom." width="600" class="center" /></p>
 
 <p>Many thought this was text, and tried to decipher it, without making much (known) progress. Nonetheless, there were some early guesses which turned out to be correct. For example, the Italian traveler Pietro Della Valle, who had been in the region between 1616-1621, saw the glyph</p>
 
@@ -43,7 +43,7 @@
 
 <p>Carsten Niebuhr, a German mathematician and cartographer, excelled in his studies, and was thus recommended to be part of the Danish Arabia expedition at the age of 27. You can see his journey route below:</p>
 
-<p><img src="/assets/images/2026-07-25-00-40-35.png" alt="map of the danish expedition to yemen" width="600" class="center" /></p>
+<p><img src="/assets/images/2026-07-25-00-40-35.webp" alt="map of the danish expedition to yemen" width="600" class="center" /></p>
 
 <p><em>Image from <a href="https://twitter.com/deSyracuse/status/1171377770598977536">deSyracuse</a>.</em></p>
 
@@ -53,7 +53,7 @@
 
 <p>Second, Niebuhr noticed that there was not just one but three types of script. See an image of how he classified them below (on the right, tables B, C, and D):</p>
 
-<p><img src="/assets/images/2026-07-25-14-25-10.png" alt="Niebuhr's table of script types" width="600" class="center" /></p>
+<p><img src="/assets/images/2026-07-25-14-25-10.webp" alt="Niebuhr's table of script types" width="600" class="center" /></p>
 
 <p>Not having seen the inscriptions myself, it is difficult to know how easy it is to tell in person, but once they are organized like this it is relatively easy to see the differences. In type B, for example, the wedges only appear vertically or horizontally, <em>except</em> when the wedge is used alone. In type C, various forms of diagonally oriented wedges appear. Type D is somewhat similar to type B, but there are generally more wedges. Probably there was some physical separation between the blocks, making it easier for Niebuhr to tell that they were meant to be distinct.</p>
 
@@ -103,7 +103,7 @@
 
 <p>Here, Grotefend did not give a specific example, but it’s fairly easy to find one. Consider the often-recurring pattern “𐎧𐏁𐎠𐎹𐎰𐎡𐎹”, and how it is recorded in Niebuhr’s original table. We can see an instance of the <em>left</em> part of it appearing on the right side of second line and the <em>right</em> part at the left side of the third line. This provides reasonably strong indication that the glyphs are read left-to-right, top-to-bottom, just like the Latin alphabet usually is.</p>
 
-<p><img src="/assets/images/2026-07-25-16-22-04.png" alt="linebreak of common cuneiform word" width="600" class="center" /></p>
+<p><img src="/assets/images/2026-07-25-16-22-04.webp" alt="linebreak of common cuneiform word" width="600" class="center" /></p>
 
 <h3 id="the-pattern-𐎧𐏁𐎠𐎹𐎰𐎡𐎹-likely-means-king-with-the-kings-name-appearing-to-its-left">The pattern “𐎧𐏁𐎠𐎹𐎰𐎡𐎹” likely means “king”, with the king’s name appearing to its left</h3>
 
@@ -241,7 +241,7 @@ son of … lord Ardashir, king of kings of the Iranians…</p>
 
 <p>Grotefend, not being an expert in ancient Persian himself, used a dictionary of Old Persian words to reconstruct even more. For example, <span style="color:purple">𐎺𐏀𐎼𐎣</span> would read as “e?r?” based on what we have deduced. Grotefend thinks this word is an adjective (as it appears after “king”), and finds from the dictionary the word “eghré”, meaning “strong” or “great”. Thus he further connected “𐏀” with “gh” and “𐎣” with “é”. Through such a process, he constructed the following table and provided the meaning of the shorter inscriptions from Niebuhr:</p>
 
-<p><img src="/assets/images/2026-07-26-18-24-36.png" alt="grotefend's table of old persian cuneiform decipherment" width="600" class="center" /></p>
+<p><img src="/assets/images/2026-07-26-18-24-36.webp" alt="grotefend's table of old persian cuneiform decipherment" width="600" class="center" /></p>
 
 <p>Well, then, this looks good, are we done now?</p>
 
@@ -316,7 +316,7 @@ son of … lord Ardashir, king of kings of the Iranians…</p>
 
 <p>Here, the British officer Henry Rawlinson played a role similar to Niebuhr. During his time in Persia, Rawlinson provided an accurate depiction of the <a href="https://en.wikipedia.org/wiki/Behistun_inscription">Behistun Inscription</a>, which has inscriptions in all cuneiform types, but which are much longer. This seems to have been enough source material for the decipherment of the other types. Just look at how much is inscribed: all the “lines” you see on the left, on the right, and on the bottom of the photograph are all in fact cuneiform from what I can see.</p>
 
-<p><img src="/assets/images/2026-08-08-17-59-53.png" alt="A photograph of the Behistun inscription" width="600" class="center" /></p>
+<p><img src="/assets/images/2026-08-08-17-59-53.webp" alt="A photograph of the Behistun inscription" width="600" class="center" /></p>
 
 <p>But that’s a story for another day, and I’ve satisfied my itch for a while. When (if?) we come back to this topic, we’ll describe what ideas were used in deciphering the other, substantially more complex cuneiform types.</p>
 
