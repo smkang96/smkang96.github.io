@@ -49,9 +49,9 @@ An important concept in understanding where babies came from is the age-specific
 
 |Age|Babies Born in 2020|Total women of age|**ASBR**|
 |--|--|--|--|
-|20|986|642242|986/642242=0.0015|
-|25|4530|727952|4530/727952=0.0062|
-|30|20439|677332|20439/677332=0.0301|
+|20|986|307920|986/307920=0.0032|
+|25|4530|336810|4530/336810=0.0134|
+|30|20439|315011|20439/315011=0.0649|
 
 In case you didn't know, the concept of ASBRs (also called ASFR for fertility rate) is fundamental to the commonly cited "birth rate", because "birth rate" is often Total Fertility Rate (TFR), which is the sum of ASBR values in a particular year. TFR represents the expected number of babies a woman would have if the current age-specific birth rates held for the entirety of her child-bearing life.
 
@@ -89,7 +89,7 @@ In South Korea, marriage is a large practical barrier/precursor to childbirth. S
 
 So to understand childbirth rates, it is important to understand marriage rates. Which tell a different story from births! If one looks at the marriage rate, they show a strong rebound from 2023 (unlike the births case), with the total number of marriages increasing by 25%:
 
-![plot of marriages by year showing marriages dropping by more than 50% from 1990 to 2021, then increasing 25% from 2021 levels](/assets/images/2026-09-26-16-31-31.webp){: width="600" .center}
+![plot of marriages by year showing marriages dropping by more than 50% from 1990 to 2021, then increasing 25% from 2021-2023 levels](/assets/images/2026-09-26-16-31-31.webp){: width="600" .center}
 
 Furthermore, if we draw the cumulative marriage rate by age cohort, there is a clear pattern of catching up, unlike in the birth case:
 
@@ -122,7 +122,7 @@ We can next do a cohort-based analysis, tracking how many cumulative babies coup
 
 ![cohort-level cumulative births are almost identical for marriages in 2010-2016, but start to steeply decrease from couples married in 2017](/assets/images/2026-12-04-02-14-18.webp){: width="600" .center}
 
-Among couples married between 2010 and 2016, there is almost no difference in the cumulative birth rate curve: the lines are practically indistinguishable. However, starting from 2017, we start to see married couples having increasingly fewer babies relative to their marriage duration. Couples married in 2021 now have almost exactly one baby on average, four years into their marriage; this is a ~30% decrease in just five years, relative to couples married in 2016 at the same duration. This is another indication, along with the increase in firstborn proportion, that family composition has started to change from its statistically stable form in the 2010s.
+Among couples married between 2010 and 2016, there is almost no difference in the cumulative birth rate curve: the lines are practically indistinguishable. However, starting from 2017, we start to see married couples having increasingly fewer babies relative to their marriage duration. Couples married in 2021 now have almost 0.8 babies on average, four years into their marriage; this is a ~30% decrease in just five years, relative to couples married in 2016 at the same duration. This is another indication, along with the increase in firstborn proportion, that family composition has started to change from its statistically stable form in the 2010s.
 
 ## Conclusion
 
@@ -139,4 +139,4 @@ To be clear, my expectations were wrong before, and could be wrong again. In 202
 ## Footnotes
 
 [^1]: The marriage-based analysis cannot capture babies born out of wedlock. Such babies have been rapidly increasing and are responsible for around a 1%p increase in births when comparing 2023 to 2025. This means the 1.088 number, along with the number of out-of-wedlock babies, explains almost all of the 10.4% increase in babies from 2023 to 2025.
-[^2]: I was initially confused that the cumulative birth rate was plateauing at 1.75 for the 2010-2016 cohorts considering TFR hasn't been at that level in a while, but this makes sense because not everyone is getting married.
+[^2]: I was initially confused that the cumulative birth rate was plateauing at 1.4 for the 2010-2016 cohorts considering TFR hasn't been at that level in a while, but this makes sense because not everyone is getting married.
