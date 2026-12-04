@@ -67,7 +67,7 @@ In fact, the recent changes are hard to make out because they are so dim in the 
 
 There is a clean pattern: ASBR decreased for mothers aged 33 and younger, after which there is an increase. This means that women of 33 and younger are less likely to have children (indeed, substantially less likely: the average 30-year-old woman is roughly 25% less likely to have a child), while women of 34 and older are more likely to bear children. Thus, while birth rate is recovering, it isn't exactly a return to prior times; **mothers have become older**.
 
-## Answer 3. The babies likely aren't from a COVID rebound
+## Answer 3. There aren't enough babies to recover from COVID yet
 
 A key question: is the baby increase a "COVID rebound"? That is, did potential mothers postpone childbearing during the hectic days of the pandemic, then engage in ["revenge birthing"](https://en.wikipedia.org/wiki/Revenge_buying) in 2024-2025? One way of looking at this is to compare mothers born in 1980, who spent most of their childbearing age prior to COVID, and mothers born in 1990 who were directly impacted by COVID. Specifically, if a strong COVID effect existed, we would see cumulative birth rate for cohorts plateauing then rapidly rebounding to the level of previous cohorts.
 
@@ -77,7 +77,7 @@ Ready to look for that? Brace yourself, because you'll have to squint to see any
 
 This paints an even more damning picture than I was imagining. Each successive cohort of women has been having fewer children; there is _no_ birth cohort between 1981-1995 (and indeed up to 2000, although those graphs are short) that had higher births than its previous cohort at a given age. A shocking statistic is that for the 1981-born cohort, the average woman had 0.66 babies by the time she was 30 years old; for the 1995-born cohort, the average woman had 0.22 babies, a decrease of 66% in the span of 14 years - less than a single generation!
 
-How can we square the fact that each cohort is having fewer babies than the one before, yet we see a birth rate increase for 2025? The best way is to remember how birth rates increased for 34+ year-old mothers. That is, a catch-up _is_ happening at later ages. It's just that in the cumulative birth plot above, cohorts have already "lost" so many babies relative to earlier cohorts by the 34 y/o point that the birth rate gains at older ages are simply not enough to bridge the gap.
+How can we square the fact that each cohort is having fewer babies than the one before, yet we see a birth rate increase for 2025? The best way is to remember how birth rates increased for 34+ year-old mothers. That is, a catch-up _is_ happening at later ages. It's just that cohorts have already "lost" so many babies relative to earlier cohorts that the current birth rate gains are simply not enough to bridge the gap.
 
 To conclude, I don't see strong evidence for a COVID effect or a longer-term birth rate increase. Rather, that the 1995 cohort has the lowest ever birth rate at the 30 y/o point casts a pessimistic shadow on the birth rate recovery.
 
