@@ -6,6 +6,7 @@ description: "The ideas behind the decipherment of Old Persian Cuneiform"
 categories: hobby fun
 giscus_comments: true
 related_posts: true
+thumbnail: /assets/images/2026-07-24-21-45-34.webp
 ---
 
 How did people learn to read this stuff?

@@ -6,6 +6,7 @@ description: "Understanding the recent birth rate increase of South Korea"
 categories: hobby fun demographics
 giscus_comments: true
 related_posts: true
+thumbnail: /assets/images/2026-09-22-23-38-19.webp
 ---
 
 Back in 2022 I was drawing graphs like this:
