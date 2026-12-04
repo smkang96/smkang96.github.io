@@ -10,7 +10,7 @@ related_posts: true
 
 Back in 2022 I was drawing graphs like this:
 
-![graph up to 2020 showing babies per year plummeting to less than a third over forty years](/assets/images/2026-09-21-20-58-19.png){: width="600" .center}
+![graph up to 2020 showing babies per year plummeting to less than a third over forty years](/assets/images/2026-09-21-20-58-19.webp){: width="600" .center}
 
 ... which, you know, doesn't look great.
 
@@ -18,7 +18,7 @@ So when I went to Korea a few months ago, I was surprised to hear a few people w
 
 This is how much better they got:
 
-![graph up to 2025 showing small uptick in babies starting from 2024](/assets/images/2026-09-21-20-56-58.png){: width="600" .center}
+![graph up to 2025 showing small uptick in babies starting from 2024](/assets/images/2026-09-21-20-56-58.webp){: width="600" .center}
 
 Notice the little uptick at the end? Yeah, that's the birth rate increase. It's honestly not much and might just be a hiccup before further decline, but maybe it's a start.
 
@@ -30,13 +30,13 @@ Disclosure: all words and analysis are from myself. I got typo checks and a few 
 
 One quick thing to do is to split the babies by whether they are firstborn, second-born, etc.:
 
-![graph stratifying births by birth order showing clear uptick in firstborns, muted increase in secondborns, continued decrease in third and fourthborns](/assets/images/2026-12-04-11-47-03.png){: width="600" .center}
+![graph stratifying births by birth order showing clear uptick in firstborns, muted increase in secondborns, continued decrease in third and fourthborns](/assets/images/2026-12-04-11-47-03.webp){: width="600" .center}
 
 Immediately, we can tell that almost all of the birth increase of 2024 and 2025 has been driven by an increase in firstborn children. Second-born children have increased by a very small amount from 2023 (+4,838), while third- and fourth-born children have continued decreasing.
 
 As a result, the proportion of firstborn children has increased above 60% for the first time:
 
-![proportion graph of nth-borns, showing firstborn proportion increasing above 60% in 2023 at the expense of thirdborns+](/assets/images/2026-09-21-21-35-32.png){: width="600" .center}
+![proportion graph of nth-borns, showing firstborn proportion increasing above 60% in 2023 at the expense of thirdborns+](/assets/images/2026-09-21-21-35-32.webp){: width="600" .center}
 
 The optimistic way of reading this is that there has been a big cohort of newly-weds who are having their first baby. Under this reading, we would see the ratio of second-borns recovering in the next few years.
 
@@ -56,13 +56,13 @@ In case you didn't know, the concept of ASBRs (also called ASFR for fertility ra
 
 By comparing ASBR statistics over years, we can understand whether women of certain ages are having proportionally more or fewer babies. There are different ways of visualizing ASBR evolution over time. Here is a visualization showing how ASBR changed from 1981 to 2025:
 
-![heatmap of ASBR over years. It is bright on left and dim on the right, with the heated region gradually moving up as graph goes to right](/assets/images/2026-09-22-22-41-06.png){: width="600" .center}
+![heatmap of ASBR over years. It is bright on left and dim on the right, with the heated region gradually moving up as graph goes to right](/assets/images/2026-09-22-22-41-06.webp){: width="600" .center}
 
 It shows the birth rate story we saw in the first graph in a different way. We can see two things: the bright part of the graph goes up as we get to recent times, showing how mothers have grown older as time goes by. Second, the heatmap has become noticeably dimmer in the last ten years, representing the decrease in birth rate.
 
 In fact, the recent changes are hard to make out because they are so dim in the heatmap. This won't do, because we are trying to understand the baby rebound of 2025. So I made a new graph, comparing the ASBR of 2020 and 2025:
 
-![bar plot showing ASBR decreasing until age 33, with a consistent increase after age 34](/assets/images/2026-09-22-22-17-57.png){: width="600" .center}
+![bar plot showing ASBR decreasing until age 33, with a consistent increase after age 34](/assets/images/2026-09-22-22-17-57.webp){: width="600" .center}
 
 There is a clean pattern: ASBR decreased for mothers aged 33 and younger, after which there is an increase. This means that women of 33 and younger are less likely to have children (indeed, substantially less likely: the average 30-year-old woman is roughly 25% less likely to have a child), while women of 34 and older are more likely to bear children. Thus, while birth rate is recovering, it isn't exactly a return to prior times; **mothers have become older**.
 
@@ -72,7 +72,7 @@ A key question: is the baby increase a "COVID rebound"? That is, did potential m
 
 Ready to look for that? Brace yourself, because you'll have to squint to see any recent plateau.
 
-![cumulative birth rate by female birth year in south korea, 1981-1995](/assets/images/2026-09-22-23-38-19.png){: width="600" .center}
+![cumulative birth rate by female birth year in south korea, 1981-1995](/assets/images/2026-09-22-23-38-19.webp){: width="600" .center}
 
 This paints an even more damning picture than I was imagining. Each successive cohort of women has been having fewer children; there is _no_ birth cohort between 1981-1995 (and indeed up to 2000, although those graphs are short) that had higher births than its previous cohort at a given age. A shocking statistic is that for the 1981-born cohort, the average woman had 0.66 babies by the time she was 30 years old; for the 1995-born cohort, the average woman had 0.22 babies, a decrease of 66% in the span of 14 years - less than a single generation!
 
@@ -84,15 +84,15 @@ To conclude, I don't see strong evidence for a COVID effect or a longer-term bir
 
 In South Korea, marriage is a large practical barrier/precursor to childbirth. See the graph below: despite a substantial increase in recent times, more than 94% of children are born to married couples.
 
-![graph showing historical out-of-wedlock birth rate  of South Korea, with annotation at maximum point showing maximum value at 5.8%](/assets/images/2026-09-26-16-27-02.png){: width="600" .center}
+![graph showing historical out-of-wedlock birth rate  of South Korea, with annotation at maximum point showing maximum value at 5.8%](/assets/images/2026-09-26-16-27-02.webp){: width="600" .center}
 
 So to understand childbirth rates, it is important to understand marriage rates. Which tell a different story from births! If one looks at the marriage rate, they show a strong rebound from 2023 (unlike the births case), with the total number of marriages increasing by 25%:
 
-![plot of marriages by year showing marriages dropping by more than 50% from 1990 to 2021, then increasing 25% from 2021 levels](/assets/images/2026-09-26-16-31-31.png){: width="600" .center}
+![plot of marriages by year showing marriages dropping by more than 50% from 1990 to 2021, then increasing 25% from 2021 levels](/assets/images/2026-09-26-16-31-31.webp){: width="600" .center}
 
 Furthermore, if we draw the cumulative marriage rate by age cohort, there is a clear pattern of catching up, unlike in the birth case:
 
-![cumulative marriage rates in birth cohorts showing younger cohorts catching up with older cohorts](/assets/images/2026-12-03-23-44-33.png){: width="600" .center}
+![cumulative marriage rates in birth cohorts showing younger cohorts catching up with older cohorts](/assets/images/2026-12-03-23-44-33.webp){: width="600" .center}
 
 Note how the younger cohorts, like the 1997 cohort, previously had lower cumulative marriage rates than the 1996 cohort, but now have reached 1996-cohort levels. This suggests in 2020-2025, COVID may have temporarily decreased marriage rate in 2020-2023, and once the effects of COVID subsided in 2024-2025, marriage rate recovered.
 
@@ -113,13 +113,13 @@ Spoiler alert: married couples _are_ having fewer children on average.
 
 Let's first look at an easy-to-understand statistic. How many children are married couples having on average within the first year of their marriage? If this looks roughly constant, that would support the hypothesis that babies are just delayed behind marriages. If this is decreasing, we shouldn't expect the 25% jump we see from increased marriages.
 
-![births within 1 year of marriage decreasing by half from 1993 to 2025, with a recent drop in 2024-2025](/assets/images/2026-12-04-12-25-14.png){: width="600" .center}
+![births within 1 year of marriage decreasing by half from 1993 to 2025, with a recent drop in 2024-2025](/assets/images/2026-12-04-12-25-14.webp){: width="600" .center}
 
 It turns out, even as birth rate relative to the population increased in 2025, the number of births per marriages in the first year actually decreased by 13% relative to 2023. Thus, total births only managed to increase because there was a 25% increase in marriages. We can do a simplistic sanity check to compare 2025 and 2023: 2025 has 1.25 times more marriages and roughly 0.87 times fewer births per marriages, translating to 1.088 times more births for 2025. In reality, we see 1.104 times more births, so this is fairly close.[^1]
 
 We can next do a cohort-based analysis, tracking how many cumulative babies couples who married in year X had. This reveals a remarkable pattern[^2]:
 
-![cohort-level cumulative births are almost identical for marriages in 2010-2016, but start to steeply decrease from couples married in 2017](/assets/images/2026-12-04-02-14-18.png){: width="600" .center}
+![cohort-level cumulative births are almost identical for marriages in 2010-2016, but start to steeply decrease from couples married in 2017](/assets/images/2026-12-04-02-14-18.webp){: width="600" .center}
 
 Among couples married between 2010 and 2016, there is almost no difference in the cumulative birth rate curve: the lines are practically indistinguishable. However, starting from 2017, we start to see married couples having increasingly fewer babies relative to their marriage duration. Couples married in 2021 now have almost exactly one baby on average, four years into their marriage; this is a ~30% decrease in just five years, relative to couples married in 2016 at the same duration. This is another indication, along with the increase in firstborn proportion, that family composition has started to change from its statistically stable form in the 2010s.
 
