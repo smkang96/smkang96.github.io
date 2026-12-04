@@ -112,11 +112,11 @@ So, there is a tension. There are two possible resolutions to this:
 
 Spoiler alert: married couples _are_ having fewer children on average.
 
-Let's first look at an easy-to-understand statistic. How many children are married couples having on average within the first year of their marriage? If this looks roughly constant, that would support the hypothesis that babies are just delayed behind marriages. If this is decreasing, we shouldn't expect the 25% jump we see from increased marriages.
+Let's first look at an easy-to-understand statistic. How many children are married couples having on average within the first few years of their marriage? If this looks roughly constant, that would support the hypothesis that babies are just delayed behind marriages. If this is decreasing, we shouldn't expect the 25% jump we see from increased marriages.
 
-![births within 1 year of marriage decreasing by half from 1993 to 2025, with a recent drop in 2024-2025](/assets/images/2026-12-04-12-25-14.webp){: width="600" .center}
+![chart showing births per marriage by years after marriage, showing recent drops in later (3-5) years of marriage](/assets/images/2026-12-04-12-25-14.webp){: width="600" .center}
 
-It turns out, even as birth rate relative to the population increased in 2025, the number of births per marriages in the first year actually decreased by 13% relative to 2023. Thus, total births only managed to increase because there was a 25% increase in marriages. We can do a simplistic sanity check to compare 2025 and 2023: 2025 has 1.25 times more marriages and roughly 0.87 times fewer births per marriages, translating to 1.088 times more births for 2025. In reality, we see 1.104 times more births, so this is fairly close.[^1]
+It turns out, even as birth rate relative to the population increased in 2025, the number of births per marriages in the first year actually decreased relative to 2023. The drop was greater among couples married for 3-5 years: the births per marriage for couples in their fifth year of marriage dropped by 23%. Thus, total births only managed to increase because there was a 25% increase in marriages.[^1]
 
 We can next do a cohort-based analysis, tracking how many cumulative babies couples who married in year X had. This reveals a remarkable pattern[^2]:
 
@@ -129,7 +129,7 @@ Among couples married between 2010 and 2016, there is almost no difference in th
 How were there more babies in 2025? We can summarize:
 
 1. Marriages, an important cultural precursor to having babies in Korea, increased by ~25% relative to 2023.
-2. Births per marriage among newlyweds, however, _decreased_ by ~13% relative to 2023.
+2. Births per marriage among the recently wedded, however, _decreased_ by ~12% relative to 2023.
 3. There is a likely family composition transition happening, hidden beneath the birth rate statistics: families with more than one child are becoming rarer, while mothers are becoming older.
 
 My goal, in understanding how babies increased in 2025, was ultimately to assess whether this was a sign of more babies to come, or whether it seemed a temporary phenomenon. As of now, the picture isn't rosy. If, as some suggest, the increase in marriages is a COVID holdback and will thus drop in the coming years, this would translate to birth rates even lower than in 2023. Even if the marriage rate stays in its 25% elevated form, the lower births per marriage statistic suggests this will not automatically translate to 25% more babies. 
@@ -138,5 +138,5 @@ To be clear, my expectations were wrong before, and could be wrong again. In 202
 
 ## Footnotes
 
-[^1]: The marriage-based analysis cannot capture babies born out of wedlock. Such babies have been rapidly increasing and are responsible for around a 1%p increase in births when comparing 2023 to 2025. This means the 1.088 number, along with the number of out-of-wedlock babies, explains almost all of the 10.4% increase in babies from 2023 to 2025.
+[^1]: Averaging the drop in births per marriage over the first five years yields an average of 11.6% drop in births per marriage. Using this, we can do a simplistic sanity check to compare 2025 and 2023: 2025 has 1.25 times more marriages and roughly 0.88 times fewer births per marriages, translating to 1.1 times more births for 2025. In reality, we see 1.104 times more births, so this is fairly close.
 [^2]: I was initially confused that the cumulative birth rate was plateauing at 1.4 for the 2010-2016 cohorts considering TFR hasn't been at that level in a while, but this makes sense because not everyone is getting married.
